@@ -1,0 +1,7 @@
+feature_set,model,cv_f1,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc,best_params
+full_enhanced,gradient_boosting,0.8119,0.8236,0.8767,0.7748,0.8226,0.9043,"{'classifier__learning_rate': 0.1, 'classifier__max_depth': 3, 'classifier__n_estimators': 150}"
+full_enhanced,random_forest,0.8071,0.8231,0.8834,0.7661,0.8206,0.9011,"{'classifier__max_depth': None, 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 250}"
+demographic_plus_behavior,gradient_boosting,0.8072,0.8199,0.8677,0.7775,0.8201,0.8994,"{'classifier__learning_rate': 0.1, 'classifier__max_depth': 3, 'classifier__n_estimators': 150}"
+demographic_plus_behavior,random_forest,0.8043,0.8176,0.8724,0.7667,0.8161,0.8972,"{'classifier__max_depth': None, 'classifier__min_samples_leaf': 1, 'classifier__n_estimators': 250}"
+full_enhanced,logistic_regression,0.8042,0.8089,0.8451,0.7812,0.8119,0.8926,"{'classifier__C': 1.0, 'classifier__class_weight': None}"
+demographic_plus_behavior,logistic_regression,0.7928,0.7948,0.835,0.7618,0.7967,0.8798,"{'classifier__C': 3.0, 'classifier__class_weight': None}"

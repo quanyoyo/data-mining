@@ -1,0 +1,6 @@
+feature_set,group_cv_f1_mean,group_cv_f1_std,group_cv_roc_auc_mean
+full_enhanced,0.8053,0.011,0.8843
+demographic_plus_behavior,0.7967,0.0127,0.8762
+assessment_only,0.7911,0.0116,0.8542
+engagement_only,0.7381,0.0148,0.8197
+demographic_only,0.6399,0.0201,0.6525

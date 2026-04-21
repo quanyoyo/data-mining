@@ -1,0 +1,6 @@
+,precision,recall,f1-score,support,best_model,train_group_count,test_group_count,train_rows,test_rows
+0,0.7771,0.8781,0.8245,3077.0,full_enhanced__gradient_boosting,22,22,26074,6519
+1,0.8767,0.7748,0.8226,3442.0,full_enhanced__gradient_boosting,22,22,26074,6519
+accuracy,0.8236,0.8236,0.8236,0.8236,full_enhanced__gradient_boosting,22,22,26074,6519
+macro avg,0.8269,0.8265,0.8236,6519.0,full_enhanced__gradient_boosting,22,22,26074,6519
+weighted avg,0.8297,0.8236,0.8235,6519.0,full_enhanced__gradient_boosting,22,22,26074,6519
